@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GhostZoom",
+  "version": "1.0.0",
+  "description": "Alt + 휠로 마우스 위치 기준 화면 확대. 인강 영상도 그냥 뚫립니다.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
